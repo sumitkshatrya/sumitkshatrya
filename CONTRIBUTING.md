@@ -41,3 +41,5 @@ Use a body for important context, decisions and verification. Preserve actual au
 ## Security
 
 Avoid publishing tokens, passwords, real user records or internal logs in issues, commits and screenshots. If a credential was committed, treat it as potentially exposed: revoke or rotate it first, then coordinate removal from tracking and, if necessary, history remediation separately. Report sensitive issues privately to the repository owner.
+
+See [Release and maintenance checklist](RELEASE_PROCESS.md) for release gates, versioning and rollback guidance.
